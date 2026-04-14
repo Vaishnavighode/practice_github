@@ -1,0 +1,89 @@
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program2 (main)
+$ code .
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program2 (main)
+$ git add p1.py
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program2 (main)
+$ git commit -m "added even/odd"
+[main (root-commit) e4de1b4] added even/odd
+ 1 file changed, 5 insertions(+)
+ create mode 100644 p1.py
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program2 (main)
+$ git branch -M main
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program2 (main)
+$ git remote add origin https://github.com/Vaishnavighode/git_program2.git
+error: remote origin already exists.
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program2 (main)
+$ git push -u origin main
+git: 'credential-manager-core' is not a git command. See 'git --help'.
+Enumerating objects: 3, done.
+Counting objects: 100% (3/3), done.
+Delta compression using up to 12 threads
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (3/3), 312 bytes | 312.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/Vaishnavighode/git_program2.git
+ * [new branch]      main -> main
+branch 'main' set up to track 'origin/main'.
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program2 (main)
+$ git checkout git_program2
+error: pathspec 'git_program2' did not match any file(s) known to git
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program2 (main)
+$ git branch
+* main
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program2 (main)
+$ git checkout -b GIT-EXAM
+Switched to a new branch 'GIT-EXAM'
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program2 (GIT-EXAM)
+$ code .
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program2 (GIT-EXAM)
+$ git branch
+* GIT-EXAM
+  main
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program2 (GIT-EXAM)
+$ git add p2.py
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program2 (GIT-EXAM)
+$ git commit -m "added reverse program"
+[GIT-EXAM f60f406] added reverse program
+ 1 file changed, 3 insertions(+)
+ create mode 100644 p2.py
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program2 (GIT-EXAM)
+$ git push -u origin GIT-EXAM
+git: 'credential-manager-core' is not a git command. See 'git --help'.
+Enumerating objects: 4, done.
+Counting objects: 100% (4/4), done.
+Delta compression using up to 12 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 351 bytes | 351.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+remote:
+remote: Create a pull request for 'GIT-EXAM' on GitHub by visiting:
+remote:      https://github.com/Vaishnavighode/git_program2/pull/new/GIT-EXAM
+remote:
+To https://github.com/Vaishnavighode/git_program2.git
+ * [new branch]      GIT-EXAM -> GIT-EXAM
+branch 'GIT-EXAM' set up to track 'origin/GIT-EXAM'.
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program2 (GIT-EXAM)
+$ git checkout main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program2 (main)
+$ git pull origin main
+From https://github.com/Vaishnavighode/git_program2
+ * branch            main       -> FETCH_HEAD
+Already up to date.

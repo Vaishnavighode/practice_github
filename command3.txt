@@ -1,0 +1,132 @@
+
+
+vaish@HP-LAPTOP MINGW64 /d/git1
+$ git clone https://github.com/Vaishnavighode/git_program3.git
+Cloning into 'git_program3'...
+warning: You appear to have cloned an empty repository.
+
+vaish@HP-LAPTOP MINGW64 /d/git1
+$ code .
+
+vaish@HP-LAPTOP MINGW64 /d/git1
+$ cd git_program3
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program3 (main)
+$ code .
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program3 (main)
+$ git status
+On branch main
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        program1.py
+        program2.py
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program3 (main)
+$ git add .
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program3 (main)
+$ git commit -m "added 1 and 2"
+[main (root-commit) fe74562] added 1 and 2
+ 2 files changed, 8 insertions(+)
+ create mode 100644 program1.py
+ create mode 100644 program2.py
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program3 (main)
+$ git remote add origin https://github.com/Vaishnavighode/git_program3.git
+error: remote origin already exists.
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program3 (main)
+$ git push -u origin main
+git: 'credential-manager-core' is not a git command. See 'git --help'.
+Enumerating objects: 4, done.
+Counting objects: 100% (4/4), done.
+Delta compression using up to 12 threads
+Compressing objects: 100% (4/4), done.
+Writing objects: 100% (4/4), 425 bytes | 425.00 KiB/s, done.
+Total 4 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/Vaishnavighode/git_program3.git
+ * [new branch]      main -> main
+branch 'main' set up to track 'origin/main'.
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program3 (main)
+$ git checkout -b GIT-EXAM-1
+Switched to a new branch 'GIT-EXAM-1'
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program3 (GIT-EXAM-1)
+$ code .
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program3 (GIT-EXAM-1)
+$ git add .
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program3 (GIT-EXAM-1)
+$ git commit -m "update program in GIT-EXAM-1"
+On branch GIT-EXAM-1
+nothing to commit, working tree clean
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program3 (GIT-EXAM-1)
+$ git push origin GIT-EXAM-1
+git: 'credential-manager-core' is not a git command. See 'git --help'.
+Total 0 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+remote:
+remote: Create a pull request for 'GIT-EXAM-1' on GitHub by visiting:
+remote:      https://github.com/Vaishnavighode/git_program3/pull/new/GIT-EXAM-1
+remote:
+To https://github.com/Vaishnavighode/git_program3.git
+ * [new branch]      GIT-EXAM-1 -> GIT-EXAM-1
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program3 (GIT-EXAM-1)
+$ git status
+On branch GIT-EXAM-1
+nothing to commit, working tree clean
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program3 (GIT-EXAM-1)
+$ git checkout main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program3 (main)
+$ git checkout -b GIT-EXAM-2
+Switched to a new branch 'GIT-EXAM-2'
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program3 (GIT-EXAM-2)
+$ git pull origin GIT-EXAM-1
+From https://github.com/Vaishnavighode/git_program3
+ * branch            GIT-EXAM-1 -> FETCH_HEAD
+Already up to date.
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program3 (GIT-EXAM-2)
+$ code .
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program3 (GIT-EXAM-2)
+$ git add .
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program3 (GIT-EXAM-2)
+$ git commit -m "modified files in GIT-EXAM-2"
+[GIT-EXAM-2 2f1e189] modified files in GIT-EXAM-2
+ 2 files changed, 3 insertions(+), 3 deletions(-)
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program3 (GIT-EXAM-2)
+$ git push origin GIT-EXAM-2
+git: 'credential-manager-core' is not a git command. See 'git --help'.
+Enumerating objects: 7, done.
+Counting objects: 100% (7/7), done.
+Delta compression using up to 12 threads
+Compressing objects: 100% (4/4), done.
+Writing objects: 100% (4/4), 395 bytes | 395.00 KiB/s, done.
+Total 4 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+remote:
+remote: Create a pull request for 'GIT-EXAM-2' on GitHub by visiting:
+remote:      https://github.com/Vaishnavighode/git_program3/pull/new/GIT-EXAM-2
+remote:
+To https://github.com/Vaishnavighode/git_program3.git
+ * [new branch]      GIT-EXAM-2 -> GIT-EXAM-2
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program3 (GIT-EXAM-2)
+$

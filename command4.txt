@@ -1,0 +1,247 @@
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program4
+$ git clone https://github.com/Vaishnavighode/git_program4.git
+Cloning into 'git_program4'...
+warning: You appear to have cloned an empty repository.
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program4
+$ code .
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program4
+$ git status
+fatal: not a git repository (or any of the parent directories): .git
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program4
+$ git add .
+fatal: not a git repository (or any of the parent directories): .git
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program4
+$ git init
+Initialized empty Git repository in D:/git1/git_program4/.git/
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program4 (master)
+$ git add .
+error: 'git_program4/' does not have a commit checked out
+fatal: adding files failed
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program4 (master)
+$ cd git_program4
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program4/git_program4 (main)
+$ git add .
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program4/git_program4 (main)
+$ git status
+On branch main
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   program1.py
+        new file:   program2.py
+
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program4/git_program4 (main)
+$ git commit -m "added files "
+[main (root-commit) 201fe54] added files
+ 2 files changed, 8 insertions(+)
+ create mode 100644 program1.py
+ create mode 100644 program2.py
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program4/git_program4 (main)
+$ git push -u origin main
+git: 'credential-manager-core' is not a git command. See 'git --help'.
+Enumerating objects: 4, done.
+Counting objects: 100% (4/4), done.
+Delta compression using up to 12 threads
+Compressing objects: 100% (4/4), done.
+Writing objects: 100% (4/4), 427 bytes | 427.00 KiB/s, done.
+Total 4 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/Vaishnavighode/git_program4.git
+ * [new branch]      main -> main
+branch 'main' set up to track 'origin/main'.
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program4/git_program4 (main)
+$ git checkout -b GIT-EXAM-1
+Switched to a new branch 'GIT-EXAM-1'
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program4/git_program4 (GIT-EXAM-1)
+$ git add .
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program4/git_program4 (GIT-EXAM-1)
+$ git commit -m "files in branch"
+On branch GIT-EXAM-1
+nothing to commit, working tree clean
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program4/git_program4 (GIT-EXAM-1)
+$ git push origin GIT-EXAM-1
+git: 'credential-manager-core' is not a git command. See 'git --help'.
+Total 0 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+remote:
+remote: Create a pull request for 'GIT-EXAM-1' on GitHub by visiting:
+remote:      https://github.com/Vaishnavighode/git_program4/pull/new/GIT-EXAM-1
+remote:
+To https://github.com/Vaishnavighode/git_program4.git
+ * [new branch]      GIT-EXAM-1 -> GIT-EXAM-1
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program4/git_program4 (GIT-EXAM-1)
+$ git status
+On branch GIT-EXAM-1
+nothing to commit, working tree clean
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program4/git_program4 (GIT-EXAM-1)
+$ git status
+On branch GIT-EXAM-1
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        IGNORE/
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program4/git_program4 (GIT-EXAM-1)
+$ ls -a
+./  ../  .git/  IGNORE/  program1.py  program2.py
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program4/git_program4 (GIT-EXAM-1)
+$ git checkout main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program4/git_program4 (main)
+$ git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        IGNORE/
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program4/git_program4 (main)
+$ git add .gitignore
+fatal: pathspec '.gitignore' did not match any files
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program4/git_program4 (main)
+$ git commit -m "added .gitignore folder"
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        IGNORE/
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program4/git_program4 (main)
+$ git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        IGNORE/
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program4/git_program4 (main)
+$ touch .gitignore
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program4/git_program4 (main)
+$ git checkout GIT-EXAM-1
+Switched to branch 'GIT-EXAM-1'
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program4/git_program4 (GIT-EXAM-1)
+$ git status
+On branch GIT-EXAM-1
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        IGNORE/
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program4/git_program4 (GIT-EXAM-1)
+$ git add .
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program4/git_program4 (GIT-EXAM-1)
+$ git commit -m "added .gitignore file"
+[GIT-EXAM-1 ed1f66a] added .gitignore file
+ 2 files changed, 2 insertions(+)
+ create mode 100644 IGNORE/test1.txt
+ create mode 100644 IGNORE/test2.txt
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program4/git_program4 (GIT-EXAM-1)
+$ git status
+On branch GIT-EXAM-1
+nothing to commit, working tree clean
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program4/git_program4 (GIT-EXAM-1)
+$ git rm -r --cached IGNORE
+rm 'IGNORE/test1.txt'
+rm 'IGNORE/test2.txt'
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program4/git_program4 (GIT-EXAM-1)
+$ git add .gitignore
+git commit -m "Fixed gitignore - removed IGNORE folder"
+fatal: pathspec '.gitignore' did not match any files
+[GIT-EXAM-1 b299a30] Fixed gitignore - removed IGNORE folder
+ 2 files changed, 2 deletions(-)
+ delete mode 100644 IGNORE/test1.txt
+ delete mode 100644 IGNORE/test2.txt
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program4/git_program4 (GIT-EXAM-1)
+$ git add .gitignore
+fatal: pathspec '.gitignore' did not match any files
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program4/git_program4 (GIT-EXAM-1)
+$ git commit -m "Fixed gitignore - removed IGNORE folder"
+On branch GIT-EXAM-1
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        IGNORE/
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program4/git_program4 (GIT-EXAM-1)
+$ git push origin GIT-EXAM-1
+git: 'credential-manager-core' is not a git command. See 'git --help'.
+Enumerating objects: 7, done.
+Counting objects: 100% (7/7), done.
+Delta compression using up to 12 threads
+Compressing objects: 100% (6/6), done.
+Writing objects: 100% (6/6), 682 bytes | 682.00 KiB/s, done.
+Total 6 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/Vaishnavighode/git_program4.git
+   201fe54..b299a30  GIT-EXAM-1 -> GIT-EXAM-1
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program4/git_program4 (GIT-EXAM-1)
+$ touch .gitignore
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program4/git_program4 (GIT-EXAM-1)
+$ code .gitignore
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program4/git_program4 (GIT-EXAM-1)
+$ ls -a
+./  ../  .git/  .gitignore  IGNORE/  program1.py  program2.py
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program4/git_program4 (GIT-EXAM-1)
+$ git add .gitignore
+git commit -m "Added .gitignore to ignore IGNORE folder"
+[GIT-EXAM-1 ed3c504] Added .gitignore to ignore IGNORE folder
+ 1 file changed, 1 insertion(+)
+ create mode 100644 .gitignore
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program4/git_program4 (GIT-EXAM-1)
+$ git push origin GIT-EXAM-1
+git: 'credential-manager-core' is not a git command. See 'git --help'.
+Enumerating objects: 4, done.
+Counting objects: 100% (4/4), done.
+Delta compression using up to 12 threads
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (3/3), 340 bytes | 340.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/Vaishnavighode/git_program4.git
+   b299a30..ed3c504  GIT-EXAM-1 -> GIT-EXAM-1
+
+vaish@HP-LAPTOP MINGW64 /d/git1/git_program4/git_program4 (GIT-EXAM-1)
+$
